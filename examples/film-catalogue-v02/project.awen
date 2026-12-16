@@ -1,0 +1,41 @@
+AWEN 0.2
+REVISION film-catalogue-example-1
+PROJECT Community Film Catalogue
+OUTPUT Static film catalogue with title search, for local review
+
+ROOT
+  Help viewers find published films by title without changing what is eligible for discovery.
+
+APPLY accessible-catalogue release-checks
+
+SOURCES
+  PRODUCT   ./sources/brief.md         AUTHORITATIVE
+  NOTICE    ./sources/notice.txt      AUTHORITATIVE VERBATIM
+  DATA      ./sources/catalogue.json  AUTHORITATIVE
+  RESEARCH  ./sources/research.md     CONTEXT
+
+BEHAVIOR
+  An empty query shows all published films in source order.
+  Match a query against titles without regard to case.
+  No matches show the approved notice. Draft entries never enter public output.
+
+REQUIRE
+  Use no remote dependencies.
+  Keep production files separate from the supplied source fixture.
+
+NON-GOALS
+  Authentication, submissions, recommendations, or deployment.
+
+EXECUTION
+  1. Expand the patterns, read the sources in order, and resolve any conflicts before editing.
+  2. After step 1, build the published-only list from the supplied records.
+  3. After step 2, add keyboard-operable search and the verbatim no-results notice.
+  4. After step 3, run each acceptance check and record the evidence.
+  5. After step 4, hand off the local preview; do not publish.
+
+DONE WHEN
+  1. An empty query shows exactly After the Rain and Night Ferry, in that order.
+  2. RAIN matches only After the Rain.
+  3. Lantern shows the exact no-results notice. Its draft record is absent from public artifacts.
+  4. Searching and clearing work by keyboard at phone and desktop widths; status is announced.
+  5. A local preview and check report exist. Nothing is deployed.

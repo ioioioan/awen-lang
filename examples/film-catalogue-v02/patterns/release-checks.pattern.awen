@@ -1,0 +1,7 @@
+PATTERN release-checks
+
+APPROVAL
+  HUMAN publication and any change to the approved notice
+
+FORBID
+  Shipping the unfiltered fixture or other material marked draft.

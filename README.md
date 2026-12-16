@@ -10,6 +10,16 @@ You explore, research, argue, refine and lock decisions in whatever workspace yo
 
 > **Vibe freely. Commit deliberately. Build precisely.**
 
+## v0.2 release candidate
+
+Try the [Community Film Catalogue](examples/film-catalogue-v02/): a full assembly
+sheet with nested and ordered pattern application, authoritative and verbatim
+sources, a permitted stand-in, human approvals and numbered execution and
+acceptance steps. Use the [Awen skill](skills/awen-lang/SKILL.md) as an optional
+handoff helper. The [candidate profile](skills/awen-lang/references/v02-profile.md)
+documents the example's resolution rules. Start your own handoff with the
+[v0.2 template](TEMPLATE-0.2.awen) and use the [v0.2 candidate specification](SPEC-0.2.md) for the rules. See the [original ROOT and Pattern proposal](proposals/awen-0.2-root-and-pattern.md) for the design rationale. [v0.1](SPEC.md) remains the stable specification.
+
 ## For AI agents
 
 Start with [`project.awen`](project.awen), the canonical root assembly sheet. [`AGENTS.md`](AGENTS.md) directs agents there; `project.awen` defines the source reading order and authority.
@@ -18,7 +28,7 @@ Start with [`project.awen`](project.awen), the canonical root assembly sheet. [`
 AGENTS.md -> project.awen -> referenced sources -> build
 ```
 
-Every Awen project keeps `project.awen` at its project root. Copy [`TEMPLATE.awen`](TEMPLATE.awen) to that filename and replace its placeholders. Read `SOURCES` from top to bottom; reading order does not override source authority. Multiple `.awen` files may exist, but `project.awen` remains the root and can reference change/refinement sheets through `SOURCES`.
+Every Awen project keeps `project.awen` at its project root. For the v0.2 candidate, copy [`TEMPLATE-0.2.awen`](TEMPLATE-0.2.awen) to that filename and replace its placeholders. For a stable v0.1 handoff, use [`TEMPLATE.awen`](TEMPLATE.awen). Read `SOURCES` from top to bottom; reading order does not override source authority. Multiple `.awen` files may exist, but `project.awen` remains the root and can reference change/refinement sheets through `SOURCES`.
 
 For tools that do not automatically read `AGENTS.md`, use: “Start with `project.awen` and follow it as the assembly sheet.”
 
@@ -85,16 +95,18 @@ finished artifact
 11. **Roles before vendors.** Recommend tool roles and capabilities by default; lock a named tool or model only when the creator intentionally chooses it.
 12. **Deterministic checks first.** Where possible, verify outputs with tests, compilers, schemas, validators and other objective tooling rather than asking an LLM to judge everything.
 
-## Minimal example
+## Minimal example: v0.2 candidate
 
 Create a file named `project.awen` at the root of a new project:
 
 ```awen
-AWEN 0.1
+AWEN 0.2
 
 PROJECT Hello World
 OUTPUT command-line program
-ROOT .
+
+ROOT
+  Give the person running the program a simple greeting.
 
 SOURCES
   PRODUCT ./docs/requirements.md AUTHORITATIVE
@@ -102,8 +114,13 @@ SOURCES
 REQUIRE
   print Hello, world! to standard output
 
+EXECUTION
+  1. Read the authoritative requirement.
+  2. After step 1, implement the program.
+  3. After step 2, run the program and record its output.
+
 DONE WHEN
-  running the program prints Hello, world!
+  1. Running the program prints Hello, world!
 ```
 
 Create `docs/requirements.md` with the single requirement: "The program prints Hello, world! to standard output." Give the project directory to a capable coding agent and instruct it to start with `project.awen`.
@@ -138,10 +155,12 @@ See [`TOOLS.md`](TOOLS.md) for the tool-selection philosophy.
 
 - [`project.awen`](project.awen) — canonical root assembly sheet, source reading order and authority for this repository.
 - [`AGENTS.md`](AGENTS.md) — operating instructions directing AI agents to `project.awen`.
-- [`SPEC.md`](SPEC.md) — Awen Lang v0.1 specification.
+- [`SPEC-0.2.md`](SPEC-0.2.md) — current release candidate specification.
+- [`SPEC.md`](SPEC.md) — stable Awen Lang v0.1 specification.
 - [`WORKFLOW.md`](WORKFLOW.md) — how Awen fits between creative work and production.
 - [`TOOLS.md`](TOOLS.md) — AI-agnostic tool roles, optional integrations and verification guidance.
-- [`TEMPLATE.awen`](TEMPLATE.awen) — starting template to save as `project.awen`.
+- [`TEMPLATE-0.2.awen`](TEMPLATE-0.2.awen) — v0.2 candidate starting template.
+- [`TEMPLATE.awen`](TEMPLATE.awen) — stable v0.1 template.
 - [`examples/`](examples/README.md) — introductory and complete examples across software, book, video and data outputs, including a generic existing-project refinement handoff.
 
 ## MVP status

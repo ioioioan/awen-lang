@@ -1,6 +1,8 @@
 # Examples
 
-All examples use generic project names. The complete-project directory contains its declared source documents, but no generated application. The other examples are illustrative and may require you to create referenced files.
+All examples use generic project names. The two full handoffs include their exact source files, but no generated application. The shorter examples are illustrative and may require you to create referenced files.
+
+## Stable v0.1 examples
 
 1. [Complete New Project handoff](complete-project/README.md) — full source pack, numbered build tasks, acceptance checks and a named refinement sheet.
 2. [Hello World](hello-world.awen) — minimal software handoff.
@@ -9,6 +11,10 @@ All examples use generic project names. The complete-project directory contains 
 5. [Book](book.awen) — manuscript editing.
 6. [Video](video.awen) — short film.
 7. [Data](data.awen) — dataset transformation.
+
+## v0.2 release candidate
+
+[Community Film Catalogue](film-catalogue-v02/README.md) includes a semantic ROOT, three reusable patterns, reference data, a verbatim source, and numbered execution and acceptance steps. Keep the whole example folder together.
 
 ## Using an example
 

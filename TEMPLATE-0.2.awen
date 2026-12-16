@@ -1,0 +1,25 @@
+AWEN 0.2
+PROJECT <project name>
+OUTPUT <reviewable deliverable>
+
+ROOT
+  <essential intent that must survive a change of tools or implementation>
+
+SOURCES
+  PRODUCT ./sources/brief.md AUTHORITATIVE
+
+REQUIRE
+  <non-negotiable requirement>
+
+APPROVAL
+  HUMAN publishing the output
+
+EXECUTION
+  1. Read the exact sources; report missing inputs and conflicts before building.
+  2. After step 1, produce the locally reviewable output.
+  3. After step 2, run the numbered acceptance checks and record evidence.
+  4. After step 3, hand off for review. Stop before publishing.
+
+DONE WHEN
+  1. <observable acceptance check and expected result>
+  2. The reviewable output and check evidence are available; nothing is published.

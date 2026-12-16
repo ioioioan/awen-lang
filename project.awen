@@ -1,27 +1,34 @@
-AWEN 0.1
+AWEN 0.2
 
 PROJECT Awen Lang
 OUTPUT language specification, documentation and assembly-sheet examples
-ROOT .
+
+ROOT
+  Preserve settled creative intent in a portable, human-readable handoff to any capable production tool.
 
 SOURCES
-  SPECIFICATION ./SPEC.md AUTHORITATIVE
+  CANDIDATE ./SPEC-0.2.md AUTHORITATIVE
+  LEGACY ./SPEC.md AUTHORITATIVE
   CONTRIBUTING ./CONTRIBUTING.md AUTHORITATIVE
   OVERVIEW ./README.md CONTEXT
   WORKFLOW ./WORKFLOW.md CONTEXT
   TOOLS ./TOOLS.md CONTEXT
-  TEMPLATE ./TEMPLATE.awen CONTEXT
+  TEMPLATE ./TEMPLATE-0.2.awen CONTEXT
   EXAMPLES ./examples/README.md CONTEXT
 
 REQUIRE
-  keep SPEC.md authoritative for language semantics
-  keep documentation, template and examples consistent with the specification
-  preserve the small, declarative and AI-agnostic nature of Awen
+  Use SPEC-0.2.md as the governing candidate specification; SPEC.md governs stable v0.1.
+  Keep each version's documentation, template and examples consistent with its specification.
+  Preserve the small, declarative and AI-agnostic nature of Awen.
 
 EXECUTION
   INSTRUCTIONS ./AGENTS.md
-  template and example sheets illustrate usage; their production tasks are not this repository's build
+  1. Read the versioned specifications, sources and contribution guidance.
+  2. After step 1, change only files in the accepted scope; example tasks are not this repository's build.
+  3. After step 2, check navigation, example source paths and compatibility of untouched v0.1 sheets.
+  4. After step 3, report evidence and any release steps still awaiting approval.
 
 DONE WHEN
-  the requested repository change is reflected consistently in affected documentation, template and examples
-  repository documentation links resolve and illustrative project paths are identified as such
+  1. Affected documentation, template and examples agree with their declared version.
+  2. Repository documentation links resolve and illustrative project paths are identified as such.
+  3. Candidate status and the stable v0.1 path remain explicit.

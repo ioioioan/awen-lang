@@ -1,0 +1,10 @@
+PATTERN accessible-catalogue
+
+APPLY static-preview
+
+REQUIRE
+  Give the search field a visible label.
+  Expose search status to assistive technology.
+
+PREFER
+  Progressive enhancement; keep the published list useful without JavaScript.

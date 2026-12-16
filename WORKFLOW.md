@@ -31,7 +31,7 @@ Do not ask the production agent to rediscover decisions that the creator has alr
 
 ## 3. Assemble
 
-Copy `TEMPLATE.awen` to `project.awen` at the project root and fill it from the committed synthesis. Replace placeholders and remove unused optional sections.
+For the current v0.2 candidate, copy [`TEMPLATE-0.2.awen`](TEMPLATE-0.2.awen) to `project.awen` at the project root. Write the semantic `ROOT`, fill the sheet from the committed synthesis, and replace placeholders and unused sections. If using reusable patterns, declare them with `APPLY` as described in the [candidate specification](SPEC-0.2.md). Number `EXECUTION` and `DONE WHEN`, and name dependencies explicitly. The [complete example](examples/film-catalogue-v02/README.md) shows the full handoff. For the stable format, use the [v0.1 template](TEMPLATE.awen) and [specification](SPEC.md); do not relabel a v0.1 sheet without updating its contents.
 
 `project.awen` is the canonical root assembly sheet. List `SOURCES` in the order the agent must read them, with explicit authority and handling qualifiers. Reading order does not override authority.
 
@@ -67,7 +67,7 @@ Agents must start with `project.awen`, then follow its source reading order, aut
 AGENTS.md -> project.awen -> referenced sources -> build
 ```
 
-For tools that do not automatically read `AGENTS.md`, include this in the handoff prompt: “Start with `project.awen` and follow it as the assembly sheet.” If the root sheet or a declared source is missing, surface it rather than choosing a substitute.
+For tools that do not automatically read `AGENTS.md`, include this in the handoff prompt: “Start with `project.awen` and follow it as the assembly sheet.” If the root sheet, an applied pattern or a declared source is missing, surface it rather than choosing a substitute. In the candidate, resolve patterns and conflicts in preflight before touching output, and pause dependent work on a failed prerequisite or an outstanding approval.
 
 For software this may be a coding agent. When `REPOSITORY` is declared with `MODE existing`, the agent should inspect and modify that repository rather than treating the handoff as a fresh build.
 For a book it may be a writing model or agent.

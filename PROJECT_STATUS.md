@@ -1,16 +1,20 @@
 # Project status and handoff
 
-**Status:** Awen Lang v0.1 — public proposal, available for community use and contribution.
+**Status:** Awen Lang v0.2 is the current release candidate. v0.1 remains stable and compatible.
 
 Awen is a human-readable assembly-sheet convention for passing settled decisions, exact sources, constraints and completion criteria to an AI execution tool. It is not a parser, runtime, memory system or agent orchestration framework.
 
 ## Start here
 
 1. Read [README.md](README.md) for the purpose and smallest example.
-2. Read [SPEC.md](SPEC.md) for language semantics.
-3. Copy [TEMPLATE.awen](TEMPLATE.awen) to `project.awen` in a new project.
+2. Read [SPEC-0.2.md](SPEC-0.2.md) for language semantics.
+3. Copy [TEMPLATE-0.2.awen](TEMPLATE-0.2.awen) to `project.awen` in a new project.
 4. Follow [WORKFLOW.md](WORKFLOW.md) for a handoff.
 5. Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes.
+
+## Test the candidate
+
+The [candidate specification](SPEC-0.2.md), [ready-to-copy template](TEMPLATE-0.2.awen), and [complete worked example](examples/film-catalogue-v02/README.md) are available for testing. The [v0.1 specification](SPEC.md) and [v0.1 template](TEMPLATE.awen) remain stable.
 
 ## What is established
 

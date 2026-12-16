@@ -1,0 +1,5 @@
+[
+  {"id":"film-01","title":"After the Rain","status":"published"},
+  {"id":"film-02","title":"Night Ferry","status":"published"},
+  {"id":"film-03","title":"Lantern","status":"draft"}
+]

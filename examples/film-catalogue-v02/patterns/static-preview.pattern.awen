@@ -1,0 +1,5 @@
+PATTERN static-preview
+
+SEAMS
+  Use the supplied synthetic catalogue instead of a live data feed.
+  This substitute does not waive functional search, status, or draft exclusion.
