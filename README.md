@@ -1,14 +1,35 @@
 # Awen Lang
 
-**Assembly sheets for AI production.**
+**Close the Codex session. Keep the work moving.**
 
-Awen Lang is a small declarative language for handing a settled creative synthesis to an AI, agent or production tool with precision.
+Awen keeps a project's agreed plan, source files and last verified step together. Write them down in `project.awen`, have Codex work from that file, and save a checkpoint before you stop. The next session starts from the files, not a reconstruction of the old chat.
 
-It is designed for the moment after creative exploration is finished and before production begins.
+## Try it with Codex
 
-You explore, research, argue, refine and lock decisions in whatever workspace you prefer. Then you distil the committed result into one `.awen` assembly sheet plus the exact source files that matter. A capable AI, coding agent or production tool can then execute from that handoff with less ambiguity.
+Copy the [Hello World folder](examples/hello-world-v02/) into its own local directory and open that copy in Codex. You need Python 3 for this demo, but no Awen plugin or runtime.
 
-> **Vibe freely. Commit deliberately. Build precisely.**
+**1. Build and stop.** Paste this into Codex:
+
+```text
+Read project.awen. Follow step 1 only. Update its STATE with what
+changed, what's unverified and the next step. Don't edit the agreed
+requirements. Stop after saving the files. Don't commit or push.
+```
+
+You should end with a new `hello.py` and a checkpoint pointing to step 2. The acceptance check should still be marked unrun.
+
+**2. Resume without the old chat.** Open a new Codex session in the same copy, with the files still on disk. Paste only this:
+
+```text
+Resume from project.awen. Inspect the files before relying on STATE.
+Continue from the next pending step and run the required check.
+Record the actual result in STATE. Stop for human review. Don't
+rewrite a working implementation, commit or push.
+```
+
+The second session should verify the exact greeting, write back the result and stop at the review gate. If the files or evidence no longer match the checkpoint, it should recheck rather than claim the previous result still holds.
+
+For an existing repo, keep its `AGENTS.md` and put the work's agreed plan in `project.awen`. Start by naming that file in your Codex prompt; nothing else needs installing. Use an ordinary Markdown brief when it already gives you a clean handoff. Reach for Awen when you want the same visible structure for authoritative sources, next steps, checks and decisions that need your approval.
 
 ## v0.2 release candidate
 
@@ -55,7 +76,7 @@ It can describe:
 
 Awen does **not** replace programming languages, creative tools, models, agents or production workflows. It sits above them as the assembly sheet.
 
-Awen has **no official AI vendor or execution stack**. A project can be assembled with Codex, Claude, Gemini, Cursor, another capable agent, a specialist production pipeline, or future tools without changing Awen's core model.
+**Codex is the recommended starting point.** The `.awen` file is plain text, so the project does not depend on the session, a custom Codex plugin, or a particular vendor.
 
 ## When it adds value
 
@@ -95,39 +116,9 @@ finished artifact
 11. **Roles before vendors.** Recommend tool roles and capabilities by default; lock a named tool or model only when the creator intentionally chooses it.
 12. **Deterministic checks first.** Where possible, verify outputs with tests, compilers, schemas, validators and other objective tooling rather than asking an LLM to judge everything.
 
-## Minimal example: v0.2 candidate
+## More examples
 
-Create a file named `project.awen` at the root of a new project:
-
-```awen
-AWEN 0.2
-
-PROJECT Hello World
-OUTPUT command-line program
-
-ROOT
-  Give the person running the program a simple greeting.
-
-SOURCES
-  PRODUCT ./docs/requirements.md AUTHORITATIVE
-
-REQUIRE
-  print Hello, world! to standard output
-
-EXECUTION
-  1. Read the authoritative requirement.
-  2. After step 1, implement the program.
-  3. After step 2, run the program and record its output.
-
-DONE WHEN
-  1. Running the program prints Hello, world!
-```
-
-Create `docs/requirements.md` with the single requirement: "The program prints Hello, world! to standard output." Give the project directory to a capable coding agent and instruct it to start with `project.awen`.
-
-This is a human-readable handoff, not an executable program. The agent still needs access to the source files, appropriate tools and a verification environment.
-
-For a fuller example, see the [complete New Project source pack](examples/complete-project/README.md), including a detailed assembly sheet, all declared source documents, numbered tasks, and a separate named refinement sheet.
+The [complete New Project source pack](examples/complete-project/README.md) includes an assembly sheet, its source documents and a separate named refinement sheet. The minimal [Hello World folder](examples/hello-world-v02/) above is the fastest way to try a handoff.
 
 ## Recommended production workflow
 
