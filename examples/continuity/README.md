@@ -1,14 +1,5 @@
-# Continuity Example: ZeroReel Playback
+# Continuity example: Welcome Page
 
-This example shows a production contradiction moving through the continuity loop without allowing the build agent to redefine the product silently.
+Two draft sources originally disagreed about the page greeting. The agent recorded the conflict without editing either source. The owner chose **Welcome!**, then both governing sources and the root sheet were reconciled. The page itself has not been built.
 
-During implementation, the agent finds that one authoritative source suggests sending viewers to an external platform while another implies playback on the ZeroReel film page.
-
-The example contains:
-
-- `feedback/FEEDBACK_LOG.md` — the original observation and evidence;
-- `decisions/DEC-001-film-playback.md` — the accepted resolution;
-- `PROJECT_STATE.md` — the compact checkpoint for the next session;
-- `project.awen` — the reconciled production contract.
-
-In a real project, the affected product, UX and architecture sources would also be updated. They are referenced rather than reproduced here.
+Read [the feedback](feedback/FEEDBACK_LOG.md), [the decision](decisions/DEC-001-greeting.md) and [the state](PROJECT_STATE.md), then continue from [project.awen](project.awen). This is a v0.1 example of the optional external-file continuity workflow.

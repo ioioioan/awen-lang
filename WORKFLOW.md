@@ -33,6 +33,8 @@ Do not ask the production agent to rediscover decisions that the creator has alr
 
 For the current v0.2 candidate, copy [`TEMPLATE-0.2.awen`](TEMPLATE-0.2.awen) to `project.awen` at the project root. Write the semantic `ROOT`, fill the sheet from the committed synthesis, and replace placeholders and unused sections. If using reusable patterns, declare them with `APPLY` as described in the [candidate specification](SPEC-0.2.md). Number `EXECUTION` and `DONE WHEN`, and name dependencies explicitly. The [complete example](examples/film-catalogue-v02/README.md) shows the full handoff. For the stable format, use the [v0.1 template](TEMPLATE.awen) and [specification](SPEC.md); do not relabel a v0.1 sheet without updating its contents.
 
+For a continuing v0.2 project, opt into the [focused handoff and STATE convention](SPEC-0.2.md#focused-handoffs-and-write-back-optional) to load the current step's sources and hand off verified progress. Remove the optional STATE block from the template for a one-session build.
+
 `project.awen` is the canonical root assembly sheet. List `SOURCES` in the order the agent must read them, with explicit authority and handling qualifiers. Reading order does not override authority.
 
 The assembly sheet should be short enough to inspect in one sitting and precise enough that an unfamiliar capable AI can understand the build without reading the entire creative history.

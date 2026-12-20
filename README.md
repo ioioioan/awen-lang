@@ -12,7 +12,7 @@ You explore, research, argue, refine and lock decisions in whatever workspace yo
 
 ## v0.2 release candidate
 
-Try the [Community Film Catalogue](examples/film-catalogue-v02/): a full assembly
+Start with [Hello World](examples/hello-world-v02/README.md) to build, checkpoint and resume. For a larger fictional example, try the [Community Film Catalogue](examples/film-catalogue-v02/): a full assembly
 sheet with nested and ordered pattern application, authoritative and verbatim
 sources, a permitted stand-in, human approvals and numbered execution and
 acceptance steps. Use the [Awen skill](skills/awen-lang/SKILL.md) as an optional

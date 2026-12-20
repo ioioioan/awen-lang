@@ -4,7 +4,7 @@ Awen is a portable assembly sheet for committed production decisions and their e
 
 ## Start a project
 
-Keep `project.awen` at the project root and declare `AWEN 0.2`. Start from [TEMPLATE-0.2.awen](TEMPLATE-0.2.awen), or start with the complete [Community Film Catalogue](examples/film-catalogue-v02/README.md). The latter includes working input files, not an already-built application.
+Keep `project.awen` at the project root and declare `AWEN 0.2`. Start from [TEMPLATE-0.2.awen](TEMPLATE-0.2.awen), or start with [Hello World](examples/hello-world-v02/README.md). For more patterns and source types, see the [Community Film Catalogue](examples/film-catalogue-v02/README.md). The examples include their input files, not prebuilt applications.
 
 A bare `ROOT` heading followed by indented text describes the essential intent that must survive changes to its implementation. A project normally has one semantic ROOT. Keep it separate from legacy inline `ROOT .`, which sets a path base. The directory containing `project.awen` is the default base when no inline path is given. Relative paths, including sources referenced by patterns, resolve against the project base. An existing repository's `REPOSITORY ROOT` identifies the checkout to modify; it does not define semantic intent.
 
@@ -42,3 +42,13 @@ Other v0.1 source ordering and conflict rules continue to apply. There is no new
 ## Status and open decisions
 
 The project-local resolution rules above are the [candidate profile](skills/awen-lang/references/v02-profile.md) used for the worked example, not evidence of stable ratification. The [original Root & Pattern proposal](proposals/awen-0.2-root-and-pattern.md) remains the design record. Pattern discovery beyond the local profile, new override or comment syntax, and cross-agent reproducibility remain open; the candidate promises no global registry or tool compatibility.
+
+
+## Focused handoffs and write-back (optional)
+
+1. Keep the root, requirements, source authority and approval gates visible for every step. In numbered execution, name the source aliases needed for each step (for example, “Use BRIEF”). Read those declared sources in order, including applicable authoritative dependencies and pattern constraints. If you cannot establish which sources govern, resolve the ambiguity before acting; never omit a requirement to fit a budget.
+2. When context is tight, work one step at a time, reserve room for tool output and verification, and checkpoint before starting fresh. The host, not Awen, supplies or enforces any token or context limit. Do not silently summarise away governing requirements or verbatim material.
+3. If the project opts in with a `STATE` section and local write-back is authorised, update only that section after completing a step or recording a blocker. Keep a compact current snapshot: **Next**, **Changed**, **Evidence**, **Checked against**, **Blocked**. Use observable evidence, mark unrun checks and pending approvals explicitly, and keep history in version control rather than appending a transcript. If the file changed concurrently, reread it and reconcile before writing.
+4. On resume, compare the snapshot with the actual checkout and relevant declared sources. Record the revision if known and distinguish uncommitted files from committed evidence. If the revision or relevant inputs changed, verify the affected evidence before continuing. A snapshot is never source authority, proof of approval or authorisation to commit, push or publish.
+
+This is a human-readable convention, not new executable syntax, a required skill or a token manager. Projects with existing `PROJECT_STATE.md` continuity can keep it instead of maintaining two live checkpoints. See [Hello World](examples/hello-world-v02/README.md) for a complete example.

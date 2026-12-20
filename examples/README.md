@@ -14,7 +14,9 @@ All examples use generic project names. The two full handoffs include their exac
 
 ## v0.2 release candidate
 
-[Community Film Catalogue](film-catalogue-v02/README.md) includes a semantic ROOT, three reusable patterns, reference data, a verbatim source, and numbered execution and acceptance steps. Keep the whole example folder together.
+[Hello World: build, stop, resume](hello-world-v02/README.md) is the shortest complete example, including all sources, a local check and an optional STATE checkpoint.
+
+For richer patterns, [Community Film Catalogue](film-catalogue-v02/README.md) includes a semantic ROOT, three reusable patterns, reference data, a verbatim source, and numbered execution and acceptance steps. Keep the whole example folder together.
 
 ## Using an example
 

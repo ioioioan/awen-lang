@@ -13,6 +13,8 @@ It does not provide automatic memory, automatic repository access or automatic s
 
 > Feedback records what was discovered. Decisions determine what changes. Sources preserve current truth. Awen authorises the next production run.
 
+For a lighter option on the v0.2 candidate, use an [inline STATE checkpoint](../SPEC-0.2.md#focused-handoffs-and-write-back-optional) instead of maintaining a separate `PROJECT_STATE.md`.
+
 ## Optional continuity files
 
 ```text

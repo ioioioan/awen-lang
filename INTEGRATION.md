@@ -12,7 +12,7 @@ Add these entries under the repository-contents section:
 - [`docs/AWEN_SHARED_REPOSITORY_WORKFLOW.md`](docs/AWEN_SHARED_REPOSITORY_WORKFLOW.md) — the canonical shared-repository method for planning and agent implementation.
 - [`docs/CONTINUITY.md`](docs/CONTINUITY.md) — optional context preservation across longer agent runs.
 - [`templates/`](templates/) — optional project-state, feedback and decision templates.
-- [`examples/continuity/`](examples/continuity/) — a worked ZeroReel reconciliation example.
+- [`examples/continuity/`](examples/continuity/) — a worked Welcome Page reconciliation example.
 ```
 
 Add this positioning near the main explanation of Awen:
@@ -46,7 +46,7 @@ Before committing:
 2. confirm the example uses only Awen v0.1 constructs;
 3. confirm `SPEC.md` and `TEMPLATE.awen` are unchanged;
 4. confirm the README does not claim automatic agent memory or automatic workspace synchronisation;
-5. review the ZeroReel example as public documentation rather than a private project source.
+5. review the generic example and confirm all its source paths resolve.
 
 ## Commit
 
@@ -59,11 +59,11 @@ docs: add shared repository and continuity workflow
 Suggested pull-request summary:
 
 ```text
-Adds a Git-native, agent-agnostic method for sharing authoritative sources and preserving context across longer production runs. Includes optional state, feedback and decision templates plus a worked ZeroReel example. Clarifies that Awen is strongest for greenfield work, does not provide automatic agent memory, and does not change v0.1 language semantics.
+Adds a Git-native, agent-agnostic method for sharing authoritative sources and preserving context across longer production runs. Includes optional state, feedback and decision templates plus a worked Welcome Page example. Clarifies that Awen is strongest for greenfield work, does not provide automatic agent memory, and does not change v0.1 language semantics.
 ```
 
 ## Website
 
-Do not update awenlang.org until this repository change has been merged and exercised on one real ZeroReel continuation.
+Do not update awenlang.org until this repository change has been merged and exercised on the generic continuation example.
 
 After that test, add a small link to the shared-repository workflow. Do not claim general brownfield support or automatic synchronisation.

@@ -1,0 +1,29 @@
+AWEN 0.2
+PROJECT Hello World
+OUTPUT hello.py, a tiny Python command-line program for local review
+
+ROOT
+  Print one predictable greeting that can be checked byte for byte.
+
+SOURCES
+  BRIEF ./sources/brief.md AUTHORITATIVE
+  EXPECTED ./sources/expected.txt AUTHORITATIVE VERBATIM
+
+APPROVAL
+  HUMAN changing the greeting or publishing the output.
+
+EXECUTION
+  1. Use BRIEF. Create hello.py locally; do not publish it.
+  2. After step 1, use EXPECTED. Run the check in DONE WHEN 1 and record the result.
+  3. After step 2, hand off for human review. Stop before publishing.
+
+DONE WHEN
+  1. python3 -c 'import pathlib, subprocess; assert subprocess.check_output(["python3", "hello.py"]) == pathlib.Path("sources/expected.txt").read_bytes()'
+  2. hello.py and the verification result are reviewable; nothing is published.
+
+STATE
+  Next: 1
+  Changed: none
+  Evidence: not run
+  Checked against: none
+  Blocked: none

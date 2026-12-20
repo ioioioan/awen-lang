@@ -14,7 +14,7 @@ Awen is a human-readable assembly-sheet convention for passing settled decisions
 
 ## Test the candidate
 
-The [candidate specification](SPEC-0.2.md), [ready-to-copy template](TEMPLATE-0.2.awen), and [complete worked example](examples/film-catalogue-v02/README.md) are available for testing. The [v0.1 specification](SPEC.md) and [v0.1 template](TEMPLATE.awen) remain stable.
+The [candidate specification](SPEC-0.2.md), [ready-to-copy template](TEMPLATE-0.2.awen), and [complete Hello World example](examples/hello-world-v02/README.md) are available for testing. The [v0.1 specification](SPEC.md) and [v0.1 template](TEMPLATE.awen) remain stable.
 
 ## What is established
 
