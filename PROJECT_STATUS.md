@@ -1,33 +1,20 @@
-# Project status and handoff
+# Awen Lang v0.2 closeout
 
-**Status:** Awen Lang v0.2 is the current release candidate. v0.1 remains stable and compatible.
+**Status:** v0.2 is the final experimental snapshot, preserved on the review branch. v0.1 remains the stable specification. New builds use Markdown by default. No further work on the format is planned.
 
-Awen is a human-readable assembly-sheet convention for passing settled decisions, exact sources, constraints and completion criteria to an AI execution tool. It is not a parser, runtime, memory system or agent orchestration framework.
+## What carried forward
 
-## Start here
+Keep the agreed plan, authoritative sources, next step and actual verification in the repo. A fresh session can inspect that record without relying on the old conversation. The [Markdown handoff template](HANDOFF-TEMPLATE.md) keeps this practice without requiring a new file format.
 
-1. Read [README.md](README.md) for the purpose and smallest example.
-2. Read [SPEC-0.2.md](SPEC-0.2.md) for language semantics.
-3. Copy [TEMPLATE-0.2.awen](TEMPLATE-0.2.awen) to `project.awen` in a new project.
-4. Follow [WORKFLOW.md](WORKFLOW.md) for a handoff.
-5. Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes.
+## What the test showed
 
-## Test the candidate
+Two fresh coding agents received equivalent handoffs for the same unfinished task: completing an offline download checker for the Awen website draft. One read an Awen sheet; the other read a structured Markdown brief. Both passed all 13 independent checks, wrote back their results and needed no clarification. This was one task, not a standalone Codex test or a general benchmark. It demonstrated no advantage over clear Markdown.
 
-The [candidate specification](SPEC-0.2.md), [ready-to-copy template](TEMPLATE-0.2.awen), and [complete Hello World example](examples/hello-world-v02/README.md) are available for testing. The [v0.1 specification](SPEC.md) and [v0.1 template](TEMPLATE.awen) remain stable.
+## What remains available
 
-## What is established
-
-1. The v0.1 vocabulary and repository conventions are documented.
-2. Generic illustrative examples are provided.
-3. No Awen-specific tooling is required to read the sheets.
-
-## What is not established
-
-1. Better outcomes than agent-native instructions or a clear Markdown brief.
-2. Consistent interpretation across models and vendors.
-3. Reliable cross-session continuity without a shared, current repository.
-4. Production readiness for every domain or existing codebase.
+- [v0.2 specification](SPEC-0.2.md) and [template](TEMPLATE-0.2.awen)
+- [Hello World example](examples/hello-world-v02/README.md) and [Codex walkthrough](README.md#try-the-v02-experiment-with-codex)
+- [v0.1 specification](SPEC.md) and [template](TEMPLATE.awen)
 
 ## For future contributors
 
