@@ -1,10 +1,12 @@
 # Awen Lang
 
-**Close the Codex session. Keep the work moving.**
+**Keep the handoff in the repo, not in the chat.**
 
-Awen keeps a project's agreed plan, source files and last verified step together. Write them down in `project.awen`, have Codex work from that file, and save a checkpoint before you stop. The next session starts from the files, not a reconstruction of the old chat.
+Awen v0.2 is the final snapshot of an experiment: could a dedicated assembly sheet help a fresh coding session pick up unfinished work? It made the plan and evidence visible, but on one real handoff a good Markdown brief worked just as well. Both passed all 13 checks with no clarification. See the [project closeout](PROJECT_STATUS.md) for what we tested and what we didn't.
 
-## Try it with Codex
+For new builds, use the [Markdown handoff template](HANDOFF-TEMPLATE.md). Keep the goal, authoritative sources, next step and actual verification together. Nothing needs installing. The original language, examples and optional skill remain here for anyone who wants to explore them.
+
+## Try the v0.2 experiment with Codex
 
 Copy the [Hello World folder](examples/hello-world-v02/) into its own local directory and open that copy in Codex. You need Python 3 for this demo, but no Awen plugin or runtime.
 
@@ -29,9 +31,9 @@ rewrite a working implementation, commit or push.
 
 The second session should verify the exact greeting, write back the result and stop at the review gate. If the files or evidence no longer match the checkpoint, it should recheck rather than claim the previous result still holds.
 
-For an existing repo, keep its `AGENTS.md` and put the work's agreed plan in `project.awen`. Start by naming that file in your Codex prompt; nothing else needs installing. Use an ordinary Markdown brief when it already gives you a clean handoff. Reach for Awen when you want the same visible structure for authoritative sources, next steps, checks and decisions that need your approval.
+This is a walkthrough of the preserved format, not a requirement for using Codex or a claim that Awen outperforms Markdown.
 
-## v0.2 release candidate
+## Preserved v0.2 candidate
 
 Start with [Hello World](examples/hello-world-v02/README.md) to build, checkpoint and resume. For a larger fictional example, try the [Community Film Catalogue](examples/film-catalogue-v02/): a full assembly
 sheet with nested and ordered pattern application, authoritative and verbatim
